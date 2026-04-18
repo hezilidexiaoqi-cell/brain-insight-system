@@ -1,0 +1,5 @@
+requests==2.32.3
+pymongo==4.10.1
+dnspython==2.7.0
+pandas==2.2.3
+streamlit==1.56.0
